@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "compiled": "2026-12-30",
+  "purpose": "Citation-backed pattern registry for non-templated luxury landing pages. Every pattern is graded by evidence tier so aesthetic inspiration is never confused with measured conversion proof.",
+  "evidence_tiers": {
+    "A_B_TEST": "Publicly documented split test with reported metric and context. Highest proof, still not portable without your own test.",
+    "FIELD_CORRELATION": "Real-user telemetry or CrUX field data linking performance/behavior to business outcomes. Strong directional proof, not causal on its own.",
+    "AWARD_RECOGNITION": "Awwwards/FWA-recognized luxury design with documented interaction craft. Proves aesthetic execution, NOT revenue lift.",
+    "OPEN_SOURCE_ADOPTION": "Real open-source adoption/stars/license. Proves maintainability and availability, NOT conversion lift.",
+    "METHOD": "Statistical or experimental methodology that prevents false wins.",
+    "HEURISTIC": "Synthesis of multiple sources; must be validated with your own test."
+  },
+  "sources": [
+    {"id": "S01", "title": "Dedicated landing pages vs homepage: 116% uplift (BetterWorld)", "url": "https://blog.conversionlab.no/boosting-conversions-rates-with-dedicated-landing-pages-a-case-study-from-betterworlds-recent-a-b-test/", "type": "A_B_TEST", "date": "2024-12-18"},
+    {"id": "S02", "title": "Three-word CTA A/B test: 104% more conversions (Going / Unbounce)", "url": "https://unbounce.com/conversion-rate-optimization/going-ab-testing-case-study/", "type": "A_B_TEST", "date": "2024-05-20"},
+    {"id": "S03", "title": "Small Test, Big Wins — Coris Brasil, Kaya, No Baby Blisters (VWO Research)", "url": "https://research.vwo.com/rs/007-HHD-895/images/Small_Test%2C_Big_Wins_Round_Three.pdf?version=0", "type": "A_B_TEST", "date": "2025"},
+    {"id": "S04", "title": "10 A/B testing examples and case studies (Campaign Monitor + TechInsurance)", "url": "https://unbounce.com/a-b-testing/examples/", "type": "A_B_TEST", "date": "2024-07-01"},
+    {"id": "S05", "title": "Celayix CRO: +218% landing page conversions, 47 A/B tests", "url": "https://www.yasstik.com/case-studies/celayix-saas-conversion-rate-optimization", "type": "A_B_TEST", "date": "2025"},
+    {"id": "S06", "title": "Demo requests up 127% — two-phase CTA + form redesign (Avid Demand)", "url": "https://aviddemand.com/case-study/website-testing-improves-lead-gen-results/", "type": "A_B_TEST", "date": "2024-12-01"},
+    {"id": "S07", "title": "10 landing page optimization case studies (Love Child Organics)", "url": "https://unbounce.com/landing-page-optimization/case-studies/", "type": "A_B_TEST", "date": "2024-06-28"},
+    {"id": "S08", "title": "Internee.pk homepage A/B/n pipeline — 24,000 GA4 sessions, 28 days", "url": "https://github.com/Sheharyar-ans/internee-pk-homepage-ab-testing", "type": "A_B_TEST", "date": "2025", "caveat": "Public portfolio/data-science repo claiming GA4 data; verify raw export independently before treating as canonical."},
+    {"id": "S09", "title": "Lull personalized mattress quiz — +144% CVR, +36% AOV", "url": "https://www.digioh.com/customer-stories/lull", "type": "A_B_TEST", "date": "2025"},
+    {"id": "S10", "title": "Pease Doors quiz funnels — +38% AOV, 5.27% quiz CVR", "url": "https://customers.convertflow.com/stories/pease-doors", "type": "FIELD_CORRELATION", "date": "2025"},
+    {"id": "S11", "title": "Almost Heaven 3D Customizers — +30% CVR, +21% AOV", "url": "https://www.epigraph.us/case-study/almost-heaven", "type": "A_B_TEST", "date": "2026-11-18"},
+    {"id": "S12", "title": "Neighbor 3D Configurators — +100% PDP conversion, 7x for engaged", "url": "https://epigraph.us/case-study/neighbor", "type": "FIELD_CORRELATION", "date": "2026-11-18"},
+    {"id": "S13", "title": "Verdi & Gold 3D jewellery configurator — 3.5x CVR, 8x AOV", "url": "https://morftech.io/case-study/jewellery-case-study", "type": "A_B_TEST", "date": "2025", "caveat": "Configurator + PDP rebuild + bundles shipped together; effects are not isolated."},
+    {"id": "S14", "title": "POM / Sketchfab 3D configurator — +340% CVR, +48% order size", "url": "https://www.casestudies.com/company/sketchfab/case-study/pom-increases-conversion-rate-by-340-with-a-3d-configurator", "type": "A_B_TEST", "date": "2024"},
+    {"id": "S15", "title": "Ray-Ban Speculation Rules prerendering — LCP -43%, CVR +101% mobile", "url": "https://web.dev/case-studies/rayban-speculation-rules", "type": "A_B_TEST", "date": "2025-01-28"},
+    {"id": "S16", "title": "Rakuten 24 Core Web Vitals A/B — +53.37% RPV, +33.13% CVR", "url": "https://web.dev/case-studies/rakuten", "type": "A_B_TEST", "date": "2022-08-24"},
+    {"id": "S17", "title": "Farfetch luxury retailer CWV — -1.3% CVR per +100ms LCP", "url": "https://web.dev/case-studies/farfetch", "type": "FIELD_CORRELATION", "date": "2022-07-12"},
+    {"id": "S18", "title": "Renault 10M visits — 1s LCP gain = +13% CVR", "url": "https://web.dev/case-studies/renault", "type": "FIELD_CORRELATION", "date": "2021-10-08"},
+    {"id": "S19", "title": "QuintoAndar INP -80% -> +36% conversion volume", "url": "https://web.dev/case-studies/quintoandar-inp", "type": "FIELD_CORRELATION", "date": "2025-01-22"},
+    {"id": "S20", "title": "Shopify Relive real performance (no CWV tricks) — CVR +3%, bounce -6%", "url": "https://performance.shopify.com/blogs/blog/relive-case-study", "type": "FIELD_CORRELATION", "date": "2025-10-01"},
+    {"id": "S21", "title": "Cartier — Watches & Wonders immersive alcoves (Three.js, GSAP, Lenis, Web Audio)", "url": "https://www.awwwards.com/watches-wonders-immersive-experience-for-cartier.html", "type": "AWARD_RECOGNITION", "date": "2025-10-08"},
+    {"id": "S22", "title": "Cartier — Le Chœur des Pierres, Awwwards SOTD 7.51", "url": "https://www.awwwards.com/sites/cartier-le-choeur-des-pierres", "type": "AWARD_RECOGNITION", "date": "2026-10-20"},
+    {"id": "S23", "title": "Urban Jürgensen — Awwwards SOTD 7.27 (3D watch, scroll surprises)", "url": "https://www.awwwards.com/sites/urban-jurgensen", "type": "AWARD_RECOGNITION", "date": "2025-10-30"},
+    {"id": "S24", "title": "CHANEL — Les 4 Ombres Boutons, Awwwards SOTD 7.35 (WebGL product interaction)", "url": "https://www.awwwards.com/sites/chanel-les-4-ombres-boutons", "type": "AWARD_RECOGNITION", "date": "2025-10-07"},
+    {"id": "S25", "title": "Nymphai Cosmetics — Awwwards HM 2026 (Kinfolk editorial + 3D WebGL)", "url": "https://www.awwwards.com/sites/nymphai-cosmetics", "type": "AWARD_RECOGNITION", "date": "2026-06-21"},
+    {"id": "S26", "title": "shadcn/ui — 130,961 stars, MIT", "url": "https://github.com/shadcn-ui/ui", "type": "OPEN_SOURCE_ADOPTION", "date": "2026-12"},
+    {"id": "S27", "title": "Magic UI — ~24k stars, MIT, 150+ free animated components + MCP", "url": "https://github.com/magicuidesign/magicui/", "type": "OPEN_SOURCE_ADOPTION", "date": "2026-12"},
+    {"id": "S28", "title": "2026 UI library comparison (React Bits ~54k stars MIT+Commons Clause; Aceternity no public repo)", "url": "https://tactileui.dev/blog/ui-component-libraries-compared-2026", "type": "OPEN_SOURCE_ADOPTION", "date": "2026-11-03"},
+    {"id": "S29", "title": "T-Mobile CWV field data — LCP -42%, visit-to-order +60%", "url": "https://web.dev/case-studies/t-mobile-case-study", "type": "FIELD_CORRELATION", "date": "2025-03-19"},
+    {"id": "S30", "title": "Nuvemshop image prioritization — LCP +68%, conversions +8.9%", "url": "https://web.dev/case-studies/nuvemshop", "type": "A_B_TEST", "date": "2026-06-24"}
+  ],
+  "patterns": [
+    {
+      "id": "P01", "name": "Dedicated single-action landing page (not the homepage)", "category": "layout",
+      "gimmick": false, "sources": ["S01", "S04", "S05"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "17.1% vs 7.9% conversion rate (+116%); TechInsurance +73% vs homepage; vertical pages +141% to +203%",
+      "metric": "conversion_rate", "context": "Paid/signup traffic sent to a dedicated distraction-free page instead of a multi-option homepage",
+      "applies_to": ["paid_traffic", "product_launch", "high_intent"], "price_bands": ["mid", "premium", "luxury"],
+      "intent": ["transactional", "commercial"], "luxury_fit": 4, "anti_template": 4, "effort": 2, "risk": "low", "cwv_impact": "none",
+      "guardrails": ["One primary action above the fold", "Do not strip brand storytelling entirely — compress it into one editorial sequence"],
+      "implementation": "Build a route per acquisition intent; suppress global nav on paid landers; keep one CTA plus a quiet secondary link."
+    },
+    {
+      "id": "P02", "name": "High-intent CTA reframe (trial/experience over free)", "category": "messaging",
+      "gimmick": false, "sources": ["S02", "S03"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "+104% trial starts month-over-month ('Trial for free' vs 'Sign up for free'); Kaya CTA reframe 4% -> 9.5% (+137.5%), +22% sales",
+      "metric": "cta_conversion", "context": "3-word CTA change; CTA near form reworded from generic to value-focused",
+      "applies_to": ["all"], "price_bands": ["mid", "premium", "luxury"], "intent": ["commercial", "transactional"],
+      "luxury_fit": 4, "anti_template": 3, "effort": 1, "risk": "low", "cwv_impact": "none",
+      "guardrails": ["CTA must describe the actual next step truthfully", "No fake free trials"],
+      "implementation": "Test outcome-led verb + what happens next, e.g. 'Experience the finish' / 'Book a private fitting'."
+    },
+    {
+      "id": "P03", "name": "Remove hero banner distraction; focus the primary action", "category": "layout",
+      "gimmick": false, "sources": ["S03"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "+10.82% started a quote, +28.84% new member joins (Coris Brasil); +47.46% donation CVR after removing nav/badge clutter (No Baby Blisters)",
+      "metric": "form_start_rate", "context": "Heatmaps/recordings showed hero imagery pulling attention away from the conversion form",
+      "applies_to": ["lead_gen", "quote", "high_intent"], "price_bands": ["mid", "premium", "luxury"],
+      "intent": ["transactional"], "luxury_fit": 3, "anti_template": 5, "effort": 1, "risk": "low", "cwv_impact": "positive",
+      "guardrails": ["Replace the banner with negative space and one material detail, not a stock photo", "Keep brand cues in typography and micro-detail"],
+      "implementation": "Above the fold: headline + one proof line + form/CTA + one tactile detail crop. No carousel, no multi-column nav."
+    },
+    {
+      "id": "P04", "name": "Dynamic message-to-intent mirroring (search verb / segment)", "category": "messaging",
+      "gimmick": false, "sources": ["S04", "S05"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "+31.4% trial signups over 77 days / 1,274 visits (Campaign Monitor); Celayix vertical pages +164% / +203% / +141%",
+      "metric": "conversion_rate", "context": "Headline/CTA verb dynamically matched the visitor's query or vertical segment",
+      "applies_to": ["paid_search", "multi_segment"], "price_bands": ["mid", "premium", "luxury"],
+      "intent": ["commercial", "transactional"], "luxury_fit": 4, "anti_template": 4, "effort": 3, "risk": "medium", "cwv_impact": "none",
+      "guardrails": ["Never mirror into awkward or misleading claims", "Server-render the matched copy so crawlers and LCP are unaffected"],
+      "implementation": "Map 5-20 high-intent query verbs to curated headline/CTA variants; render server-side from referrer/UTM/landing slug."
+    },
+    {
+      "id": "P05", "name": "Guided product recommendation quiz (zero-party data)", "category": "gimmick",
+      "gimmick": true, "sources": ["S09", "S10"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "Lull: +144% CVR and +36% AOV for quiz takers, ~50% email opt-in; Pease Doors: 5.27% quiz CVR (>5x site), +38% AOV, $135K/90d",
+      "metric": "conversion_rate_and_aov", "context": "3-6 guided questions; results page explains WHY the recommendation fits",
+      "applies_to": ["configurable_products", "considered_purchase", "assortment_overload"], "price_bands": ["premium", "luxury"],
+      "intent": ["commercial", "transactional"], "luxury_fit": 5, "anti_template": 5, "effort": 3, "risk": "low", "cwv_impact": "low",
+      "guardrails": ["Explain the recommendation, do not just output a SKU", "Explicit opt-in for follow-up email; no pre-ticked boxes", "Skip option back to normal browse"],
+      "implementation": "Design as a 'private fitting / consultation' ritual, 4 questions max, tactile progress, instant reasoned verdict + add-to-bag."
+    },
+    {
+      "id": "P06", "name": "Interactive 3D / AR product configurator with true-to-scale preview", "category": "gimmick",
+      "gimmick": true, "sources": ["S11", "S12", "S13", "S14"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "Almost Heaven +30% CVR/+21% AOV (4x payback in 10 wks); Neighbor +100% PDP CVR, 7x engaged; Morf 3.5x CVR/8x AOV/-70% time-to-purchase; POM +340% CVR/+48% order size",
+      "metric": "conversion_rate_and_aov", "context": "Real-time material/finish/config switches, on-hand or in-space scale, direct-to-checkout",
+      "applies_to": ["configurable_products", "high_consideration", "visual_fit_risk"], "price_bands": ["premium", "luxury"],
+      "intent": ["commercial", "transactional"], "luxury_fit": 5, "anti_template": 5, "effort": 5, "risk": "high", "cwv_impact": "high",
+      "guardrails": ["Lazy-load the 3D canvas behind a poster frame; never block LCP", "Provide a static gallery fallback and reduced-motion path", "Ship exact SKU/variant mapping to Shopify", "Budget < 200KB initial JS for the rest of the page"],
+      "implementation": "One hero SKU first. use react-three-fiber/Three.js + pre-baked GLB, standardized studio lighting, ARQuickLook/Scene Viewer on mobile, instant quote/add-to-cart."
+    },
+    {
+      "id": "P07", "name": "Above-the-fold social proof + interactive finder (with speed gate)", "category": "layout",
+      "gimmick": true, "sources": ["S08"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "6.71% -> 10.31% (+53.7% rel), bounce 47.86% -> 40.24%, 24,000 GA4 sessions / 28 days; autoplay-video variant FAILED mobile speed guardrail (>2700ms)",
+      "metric": "application_conversion_rate", "context": "Variant B (proof strip + interactive finder) beat control and an autoplay demo video variant",
+      "applies_to": ["lead_gen", "mobile_heavy"], "price_bands": ["mid", "premium"],
+      "intent": ["commercial"], "luxury_fit": 3, "anti_template": 4, "effort": 2, "risk": "low", "cwv_impact": "low",
+      "guardrails": ["Only show real, attributable proof", "Enforce a hard mobile load guardrail (<= 2,400 ms) on every variant", "No autoplay heavy video on mobile"],
+      "implementation": "Single quiet proof line + interactive selector above the fold; measure mobile speed as a blocking guardrail, not a nice-to-have."
+    },
+    {
+      "id": "P08", "name": "Speculative prerendering of the PDP / next step", "category": "performance",
+      "gimmick": false, "sources": ["S15"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "Ray-Ban: LCP 4.69s -> 2.66s on mobile (-43%), conversion rate +101.47% mobile / +156.16% desktop, exit rate -13%",
+      "metric": "conversion_rate", "context": "Speculation Rules API prerender on hover (desktop) / first PLP tiles (mobile), A/B tested",
+      "applies_to": ["all"], "price_bands": ["mid", "premium", "luxury"], "intent": ["commercial", "transactional"],
+      "luxury_fit": 5, "anti_template": 3, "effort": 3, "risk": "low", "cwv_impact": "positive",
+      "guardrails": ["Respect data-saver and privacy settings", "Do not prerender checkout/personalized URLs"],
+      "implementation": "Add <script type='speculationrules'> for PDP and collection links; prefetch on hover/tile visibility."
+    },
+    {
+      "id": "P09", "name": "Core Web Vitals discipline as a conversion feature", "category": "performance",
+      "gimmick": false, "sources": ["S16", "S17", "S18", "S19", "S20", "S29", "S30"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "Rakuten 24 A/B +53.37% RPV / +33.13% CVR; Farfetch -1.3% CVR per +100ms LCP; Renault 1s LCP gain +13% CVR; QuintoAndar -80% INP +36% conversion volume; Relive LCP -50% CVR +3%",
+      "metric": "conversion_rate", "context": "Multiple luxury/retail field datasets and A/B tests; INP matters specifically when rich interactions are added",
+      "applies_to": ["all"], "price_bands": ["mid", "premium", "luxury"], "intent": ["commercial", "transactional"],
+      "luxury_fit": 5, "anti_template": 3, "effort": 3, "risk": "low", "cwv_impact": "positive",
+      "guardrails": ["LCP < 2.5s (target < 2.0s), INP < 200ms, CLS < 0.1", "Never use scripts that detect Lighthouse and manipulate measurements — explicitly called out in the Relive case study"],
+      "implementation": "Server-render above the fold; explicit width/height on media; fetchpriority=high on LCP image; lazy 3D/video; remove unused third-party pixels."
+    },
+    {
+      "id": "P10", "name": "Progressive two-part form / step zero", "category": "layout",
+      "gimmick": false, "sources": ["S06"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "+127.05% form submissions from CTA prominence, then +58.57% additional from page clarity + 2-part registration form",
+      "metric": "form_completion_rate", "context": "Shorter initial step on the landing page; clarity on what the prospect gets",
+      "applies_to": ["lead_gen", "booking", "high_intent"], "price_bands": ["premium", "luxury"],
+      "intent": ["transactional"], "luxury_fit": 4, "anti_template": 3, "effort": 2, "risk": "low", "cwv_impact": "none",
+      "guardrails": ["State exactly what happens after submission", "Do not hide total cost or commitment in step 2"],
+      "implementation": "Step 1: one qualifying input + CTA. Step 2 (inline panel): details + calendar/quote. Preserve state on back."
+    },
+    {
+      "id": "P11", "name": "Audience-matched imagery relevance test", "category": "messaging",
+      "gimmick": false, "sources": ["S07"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "Love Child Organics: 43% -> 69% CVR (+60% rel), CPA $2.00 -> $1.30 after swapping imagery to match the target age and refining targeting",
+      "metric": "conversion_rate_and_cpa", "context": "Imagery swapped from babies to toddlers alongside ad targeting refinement",
+      "applies_to": ["paid_social", "dtc"], "price_bands": ["mid", "premium"], "intent": ["commercial"],
+      "luxury_fit": 4, "anti_template": 4, "effort": 2, "risk": "low", "cwv_impact": "low",
+      "guardrails": ["Imagery must reflect the real buyer, not an aspirational fantasy that creates returns"],
+      "implementation": "Art-direct 2-3 distinct visual hypotheses per hero; A/B test on paid traffic with identical copy."
+    },
+    {
+      "id": "P12", "name": "Form placement is empirically testable (above vs below fold)", "category": "layout",
+      "gimmick": false, "sources": ["S04"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "One case moved the form below the fold and saw +52% conversions, contradicting the 'always above the fold' rule",
+      "metric": "conversion_rate", "context": "Segment-specific test; placement is not a universal law",
+      "applies_to": ["all"], "price_bands": ["mid", "premium", "luxury"], "intent": ["commercial"],
+      "luxury_fit": 3, "anti_template": 4, "effort": 1, "risk": "low", "cwv_impact": "none",
+      "guardrails": ["Never treat CRO blog rules as universal; test placement per traffic source"],
+      "implementation": "Include fold placement as a first experiment when the offer needs education before commitment."
+    },
+    {
+      "id": "P13", "name": "Scroll-choreographed 'alcoves' / cinematic narrative chapters", "category": "gimmick",
+      "gimmick": true, "sources": ["S21", "S22", "S23", "S25"], "evidence_tier": "AWARD_RECOGNITION",
+      "measured_outcome": "Cartier Watches & Wonders (6 3D alcove scenes), Cartier Le Chœur des Pierres SOTD 7.51, Urban Jürgensen SOTD 7.27, CHANEL SOTD 7.35, Nymphai HM 2026 — aesthetic recognition, NO public revenue lift",
+      "metric": "award_score_not_revenue", "context": "Awwwards SOTD scoring weights: Design 40%, Usability 30%, Creativity 20%, Content 10%",
+      "applies_to": ["brand_story", "hero_product", "luxury"], "price_bands": ["luxury"],
+      "intent": ["informational", "commercial"], "luxury_fit": 5, "anti_template": 5, "effort": 5, "risk": "high", "cwv_impact": "high",
+      "guardrails": ["Ship a fast static 'chapter' fallback; no scroll-jacking", "Every chapter must end with a quiet, real action", "Respect prefers-reduced-motion"],
+      "implementation": "3-5 self-contained scenes using GSAP ScrollTrigger + Lenis + optional Three.js; each scene reveals one material/craft fact and one product truth."
+    },
+    {
+      "id": "P14", "name": "Hidden gestures / curiosity rewards (a tactile signature)", "category": "gimmick",
+      "gimmick": true, "sources": ["S21", "S23", "S24"], "evidence_tier": "AWARD_RECOGNITION",
+      "measured_outcome": "Cartier hidden gestures reward exploration; Urban Jürgensen scroll-based surprises; CHANEL interactive 3D product gesture — award-recognized craft, not measured sales",
+      "metric": "engagement_qualitative", "context": "Micro-interactions that reveal a detail (engraving, movement, provenance) on deliberate gesture",
+      "applies_to": ["luxury", "craft_products"], "price_bands": ["luxury"], "intent": ["informational", "commercial"],
+      "luxury_fit": 5, "anti_template": 5, "effort": 3, "risk": "medium", "cwv_impact": "low",
+      "guardrails": ["Never hide price, shipping, returns, or the CTA behind a gesture", "Discoverable via hover/focus/tap, with keyboard parity"],
+      "implementation": "One signature gesture tied to the product's real craft (e.g. hold to reveal the finish grain, drag to open a clasp)."
+    },
+    {
+      "id": "P15", "name": "Bespoke Web Audio sensory layer (opt-in, mood-led)", "category": "gimmick",
+      "gimmick": true, "sources": ["S21"], "evidence_tier": "AWARD_RECOGNITION",
+      "measured_outcome": "Cartier Watches & Wonders used a bespoke soundscape by Mooders as a narrative layer — award-recognized, no public conversion metric",
+      "metric": "engagement_qualitative", "context": "Sound treated as narrative layer, not background autoplay",
+      "applies_to": ["luxury", "brand_experience"], "price_bands": ["luxury"], "intent": ["informational"],
+      "luxury_fit": 5, "anti_template": 5, "effort": 4, "risk": "high", "cwv_impact": "low",
+      "guardrails": ["Muted by default; explicit opt-in toggle only", "Never autoplay sound", "Keep Web Audio asset < 300KB"],
+      "implementation": "Web Audio API subtle tactile tones on the signature gesture, with a visible 'Sound on' control."
+    },
+    {
+      "id": "P16", "name": "Two-color disciplined editorial palette + generous negative space", "category": "layout",
+      "gimmick": false, "sources": ["S22", "S23", "S25"], "evidence_tier": "AWARD_RECOGNITION",
+      "measured_outcome": "Urban Jürgensen #f8f5f0 / #040810; Nymphai #D9CBB6 / #A9BDC6; Cartier 2-color palette — repeated across Awwwards luxury winners",
+      "metric": "design_craft_qualitative", "context": "Restraint, material color, contrast, Kinfolk-style editorial whitespace",
+      "applies_to": ["luxury", "editorial"], "price_bands": ["premium", "luxury"], "intent": ["informational", "commercial"],
+      "luxury_fit": 5, "anti_template": 5, "effort": 1, "risk": "low", "cwv_impact": "positive",
+      "guardrails": ["WCAG AA contrast on body/CTA; do not let minimalism hide the buy action", "Derive palette from the product's real material, not a trend gradient"],
+      "implementation": "2 base colors + 1 metallic/neutral accent, 1 serif display + 1 grotesk body, 8pt spacing scale, 12-column editorial grid."
+    },
+    {
+      "id": "P17", "name": "Open-source component registries as raw material (not the design)", "category": "layout",
+      "gimmick": false, "sources": ["S26", "S27", "S28"], "evidence_tier": "OPEN_SOURCE_ADOPTION",
+      "measured_outcome": "shadcn/ui ~131k stars MIT, Magic UI ~24k stars MIT (150+ free effects + MCP), React Bits ~54k stars MIT+Commons Clause — adoption proof only, zero conversion proof",
+      "metric": "adoption_not_conversion", "context": "Copy-in source registries install via shadcn CLI; excellent primitives, catastrophic if used unmodified as a 'template'",
+      "applies_to": ["all"], "price_bands": ["mid", "premium", "luxury"], "intent": ["informational", "commercial", "transactional"],
+      "luxury_fit": 2, "anti_template": 1, "effort": 1, "risk": "medium", "cwv_impact": "medium",
+      "guardrails": ["Use at most 2-3 primitives, heavily restyled", "License check: React Bits and Aceternity restrict redistribution; Magic UI free tier and shadcn are MIT"],
+      "implementation": "Take accessible primitives (dialog, form, tabs) from shadcn/ui; author bespoke motion and layout yourself via Framer Motion / GSAP."
+    },
+    {
+      "id": "P18", "name": "Statistical integrity gate (power, SRM, guardrails, Bayesian readout)", "category": "method",
+      "gimmick": false, "sources": ["S08"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "Pre-test power (80% / 20% MDE), Bonferroni-adjusted alpha, Sample Ratio Mismatch check, 95% Wilson CIs, device/speed guardrail — prevents false wins",
+      "metric": "experiment_validity", "context": "Open-source GA4 A/B/n readout pipeline",
+      "applies_to": ["all"], "price_bands": ["mid", "premium", "luxury"], "intent": ["commercial", "transactional"],
+      "luxury_fit": 4, "anti_template": 2, "effort": 2, "risk": "low", "cwv_impact": "none",
+      "guardrails": ["Do not call a test a win before minimum sample + SRM pass + speed guardrail pass", "Report confidence intervals, not just point lifts"],
+      "implementation": "Every pattern shipped gets a pre-registered hypothesis, MDE, sample size, primary metric, guardrails, and stop rule."
+    },
+    {
+      "id": "P19", "name": "Zero-party quiz data -> lifecycle personalization", "category": "offer",
+      "gimmick": false, "sources": ["S09", "S10"], "evidence_tier": "FIELD_CORRELATION",
+      "measured_outcome": "Lull ~50% of quiz takers opted into email; Pease Doors retargeted quiz takers in Klaviyo; quiz CVR >5x site average",
+      "metric": "email_opt_in_and_retargeting", "context": "Quiz answers feed email/SMS personalization and onsite recall",
+      "applies_to": ["considered_purchase", "dtc"], "price_bands": ["premium", "luxury"],
+      "intent": ["commercial", "transactional"], "luxury_fit": 4, "anti_template": 4, "effort": 3, "risk": "low", "cwv_impact": "none",
+      "guardrails": ["Explicit consent, no pre-ticked boxes", "Use answers to serve relevant help, not pressure"],
+      "implementation": "Store quiz verdict + answers as Shopify metafields/customer metafields; trigger 3-part editorial follow-up sequence."
+    },
+    {
+      "id": "P20", "name": "Honest value stack + tasteful add-ons alongside the configurator", "category": "offer",
+      "gimmick": false, "sources": ["S13", "S11"], "evidence_tier": "A_B_TEST",
+      "measured_outcome": "Verdi & Gold +8x AOV and Morf -70% time-to-purchase; Almost Heaven +21% AOV — bundled with configurator and PDP rebuild (not isolated)",
+      "metric": "aov", "context": "Hallmarking, warranty, returns, engraving, care kit, gift wrap presented as confidence, not pressure",
+      "applies_to": ["luxury", "configurable_products"], "price_bands": ["premium", "luxury"],
+      "intent": ["transactional"], "luxury_fit": 5, "anti_template": 4, "effort": 2, "risk": "low", "cwv_impact": "none",
+      "guardrails": ["No baked-in mandatory add-ons or dark-pattern checkbox defaults", "Warranty/return terms must be real"],
+      "implementation": "Quiet line item under CTA: 'Includes hallmarking, 2-year care, 30-day returns' + 2 optional complements."
+    }
+  ],
+  "anti_patterns": [
+    {"id": "A01", "name": "Simulated GitHub A/B repos cited as real conversion proof", "reason": "Several highly starred A/B repos explicitly label traffic, conversions, and briefs as SIMULATED or FICTIONAL (e.g. willmather95/landing-page-lab, raeesa2627/flagsmith, vedhith/variant-lab seeded data, Maven Fuzzy Factory dataset). Great methodology demos, zero market evidence.", "action": "Reject as evidence; allow only for statistics code."},
+    {"id": "A02", "name": "Fake countdowns, fake stock scarcity, fabricated review stars", "reason": "FTC/ASA/consumer-protection risk and trust destruction; explicitly disallowed by the compliance gate.", "action": "Hard block."},
+    {"id": "A03", "name": "CWV manipulation scripts that detect Lighthouse and fake LCP", "reason": "Explicitly documented and rejected in the Shopify Relive case study; creates brittle, dishonest pages.", "action": "Hard block."},
+    {"id": "A04", "name": "Autoplay heavy hero video / unoptimized 3D on mobile", "reason": "The autoplay demo variant in the Internee.pk A/B/n test failed the <=2,400ms mobile speed guardrail while the interactive-finder variant won.", "action": "Poster frame + click-to-play or lazy canvas; enforce mobile speed guardrail."},
+    {"id": "A05", "name": "Generic AI/SaaS template stack: purple-blue gradient mesh + glowing border + 3 equal feature cards + floating dashboard mockup + 'Trusted by 10,000+'", "reason": "Signals copy-paste template, the exact opposite of luxury differentiation; high anti-template penalty in the scorer.", "action": "Reject in design critique; regenerate from material/craft signature."},
+    {"id": "A06", "name": "Universal CRO dogma ('form always above the fold', 'short copy always wins')", "reason": "Documented counter-example: moving a form below the fold produced +52% conversions in a segment-specific test.", "action": "Treat placement and length as hypotheses to test, never laws."}
+  ],
+  "anti_template_cliches": [
+    "purple-blue gradient mesh", "glowing animated border card", "3 equal feature cards",
+    "floating dashboard mockup", "trusted by 10000+", "AI-powered badge without proof",
+    "fake countdown timer", "stock handshake / lifestyle photo", "carousel hero",
+    "cookie-cutter bento grid", "marquee logo wall with invented brands", "glassmorphism navbar",
+    "generic 'revolutionize your workflow' headline", "interactive particle blob background"
+  ]
+}
